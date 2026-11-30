@@ -1,0 +1,86 @@
+body {
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+    margin: 0;
+    padding: 30px;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    color: #0f172a;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #2563eb;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    padding: 6px;
+    border: 3px solid #2563eb;
+    border-radius: 8px;
+}
+
+a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul, ol {
+    line-height: 1.8;
+    text-align: left;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: left;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    color: #334155;
+}
+
+th, td {
+    border: 1px solid #94a3b8;
+    padding: 10px 14px;
+}
+
+th {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
